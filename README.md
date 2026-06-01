@@ -36,21 +36,19 @@ Proyek ini adalah starter application yang siap dikembangkan untuk kebutuhan web
 
 1. Clone repository:
 
-   ```bash
-git clone https://github.com/denyfery/Laravel-Premium-Starter.git
+```bash
+git clone https://github.com/denyfery/laravel-inertia-starter-pack.git
 cd laravel-premium-starter
 ```
 
 
 2. Install dependency PHP:
-
-   ```bash
+```bash
 composer install
 ```
 
 3. Copy environment file dan generate application key:
-
-   ```bash
+```bash
 cp .env.example .env
 php artisan key:generate
 ```
@@ -58,33 +56,28 @@ php artisan key:generate
 4. Set konfigurasi database di `.env`.
 
 5. Jalankan migrasi:
-
-   ```bash
+```bash
 php artisan migrate
 ```
 
 6. Install dependency frontend:
-
-   ```bash
+```bash
 npm install
 ```
 
 7. Build asset:
-
-   ```bash
+```bash
 npm run build
 ```
 
 ## 🧪 Pengembangan Lokal
 
 Jalankan mode development dengan frontend hot reload dan backend:
-
 ```bash
 npm run dev
 ```
 
 Atau gunakan script Composer untuk menjalankan stack development jika sudah dikonfigurasi:
-
 ```bash
 composer dev
 ```
@@ -92,7 +85,6 @@ composer dev
 ## ✅ Testing
 
 Jalankan test suite dengan:
-
 ```bash
 composer test
 ```
@@ -118,21 +110,18 @@ composer test
 
 1. Buat repository di GitHub.
 2. Tambahkan remote origin:
-
-   ```bash
+```bash
 git remote add origin https://github.com/<username>/<repository>.git
 ```
 
 3. Commit semua perubahan:
-
-   ```bash
+```bash
 git add .
 git commit -m "Initial release"
 ```
 
 4. Push ke GitHub:
-
-   ```bash
+```bash
 git push -u origin main
 ```
 
